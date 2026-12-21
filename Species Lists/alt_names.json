@@ -859,8 +859,13 @@
   { "language": "uk", "name": "серпокрилець", "alts": ["стриж"] },
   {
     "language": "de",
+    "name": "Chicorée",
+    "alts": ["Wegwarte", "Gemeine Wegwarte"]
+  },
+  {
+    "language": "de",
     "name": "Amerikanische Platane",
-    "alts": ["Bergahorn", "Nordamerikanische Platane"]
+    "alts": ["Nordamerikanische Platane"]
   },
   { "language": "en", "name": "lychee", "alts": ["litchi"] },
 
