@@ -142,6 +142,12 @@
   { "language": "fr", "name": "carpe", "alts": ["koï"] },
   { "language": "fr", "name": "poisson-chat", "alts": ["barbue de rivière"] },
   { "language": "fr", "name": "morue", "alts": ["cabillaud", "skrei"] },
+  { "language": "fr", "name": "calmar géant", "alts": ["calamar géant"] },
+  {
+    "language": "fr",
+    "name": "calmar à grandes nageoires",
+    "alts": ["calamar à grandes nageoires"]
+  },
   { "language": "fr", "name": "grenouille-taureau", "alts": ["ouaouaron"] },
   { "language": "fr", "name": "serpent marin", "alts": ["pélamide"] },
   { "language": "fr", "name": "oie", "alts": ["bernache"] },
